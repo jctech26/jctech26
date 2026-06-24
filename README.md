@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hola, soy Javier Campos
 
-<!--
-**jctech26/jctech26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estoy construyendo mi perfil profesional en IA aplicada y automatización.
 
-Here are some ideas to get you started:
+## En qué me estoy formando
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Claude y modelos de lenguaje
+* Make
+* n8n
+* APIs
+* Python
+* Automatización de procesos
+* Google Workspace
+* Sistemas de IA para negocio
+
+## Objetivo
+
+Crear soluciones prácticas que ayuden a empresas a ahorrar tiempo, reducir errores y mejorar procesos de ventas, soporte, marketing y operaciones.
+
+## Proyectos en progreso
+
+* Sistema de leads con IA
+* Automatización de emails
+* Asistente de soporte
+* Chatbot con documentos
+* Fábrica de contenido audiovisual
+
